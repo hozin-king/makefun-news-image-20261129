@@ -1,0 +1,208 @@
+{
+ "columns": [
+  {
+   "section": "WORLD",
+   "stories": [
+    {
+     "body": "MSF demands accountability after the strike; the WHO condemns the killings.",
+     "headline": "Israeli Strike Kills Two MSF Workers at Gaza Clinic",
+     "kicker": "GAZA",
+     "source": "AP; Helsinki Times, 28 Nov 2026"
+    },
+    {
+     "body": "Islamabad and Ankara pledge support as Houthi attacks on the kingdom escalate.",
+     "headline": "Pakistan and Turkey Back Saudi Arabia Against Houthis",
+     "kicker": "DEFENCE PACT",
+     "source": "AP, 29 Nov 2026"
+    },
+    {
+     "body": "Official figures show the sharpest drop in decades as visa rules tighten.",
+     "headline": "UK Net Migration Falls to Lowest Level Since 1997",
+     "kicker": "BRITAIN",
+     "source": "The Daily Jagran, 29 Nov 2026"
+    },
+    {
+     "body": "Coastal drills practise landings as Taipei counts local-election votes.",
+     "headline": "Chinese Military Tests New Taiwan Landing Tactics",
+     "kicker": "CHINA",
+     "source": "The Daily Jagran; AP, 29 Nov 2026"
+    },
+    {
+     "body": "The government seeks centrist support after voters deny it an outright win.",
+     "headline": "Ruling Coalition Falls Short of a Majority",
+     "kicker": "NEW ZEALAND",
+     "source": "The Daily Jagran, 29 Nov 2026"
+    },
+    {
+     "body": "Lebanon's PM says a proposal is under way to extend the force's mandate.",
+     "headline": "Plan to Keep UN Peacekeepers Past Year-End",
+     "kicker": "LEBANON",
+     "source": "AP, 29 Nov 2026"
+    }
+   ]
+  },
+  {
+   "section": "MARKETS",
+   "stories": [
+    {
+     "body": "Shares soared 31.5% after Huang was reinstated as CEO, then fell over 7% the next day.",
+     "headline": "Huang's Return Lifts Nvidia $952 Billion in a Day",
+     "kicker": "NVIDIA",
+     "source": "Reuters; Medium, 28 Nov 2026"
+    },
+    {
+     "body": "Shares recovered to $85.73 premarket after falling below the $83 listing price days after debut.",
+     "headline": "Anthropic Climbs Back Above Its IPO Price",
+     "kicker": "ANTHROPIC",
+     "source": "Forbes Europe, 27 Nov 2026"
+    },
+    {
+     "body": "President Sheinbaum's plan pits the government against business leaders warning of inflation.",
+     "headline": "Mexico Weighs Double-Digit Minimum Wage Rise",
+     "kicker": "MEXICO",
+     "source": "Reuters, 28 Nov 2026"
+    },
+    {
+     "body": "Geraldo Alckmin is set to become public security minister in a cabinet reshuffle, sources say.",
+     "headline": "Lula Taps Vice-President Alckmin for Security Post",
+     "kicker": "BRAZIL",
+     "source": "Reuters, 28 Nov 2026"
+    },
+    {
+     "body": "A court converts Ren\u00e9 Benko's suspended sentence into six months behind bars.",
+     "headline": "Ex-Tycoon Benko's Suspended Term Becomes Prison",
+     "kicker": "AUSTRIA",
+     "source": "Reuters, 28 Nov 2026"
+    },
+    {
+     "body": "A Panama-flagged vessel with 208 containers went down off the western coast early on Thursday.",
+     "headline": "Cargo Ship Sinks Off Cuba; One Dead, Three Missing",
+     "kicker": "CUBA",
+     "source": "Reuters, 28 Nov 2026"
+    }
+   ]
+  },
+  {
+   "section": "TECH",
+   "stories": [
+    {
+     "body": "Open models now take 78.4% of OpenRouter usage; Revolut says it cut AI spending tenfold using Z.ai's GLM.",
+     "headline": "Cheap Chinese Models Squeeze OpenAI, Anthropic",
+     "kicker": "AI PRICE WAR",
+     "source": "Le Monde via Medium, 25 Nov 2026"
+    },
+    {
+     "body": "The 480-billion-parameter model ranks first in image-to-video generation, tied with Seedance 2.5.",
+     "headline": "Sand AI's MAGI-2 Tops Video Charts at a Seventh of Cost",
+     "kicker": "VIDEO AI",
+     "source": "Artificial Analysis via Medium, 24 Nov 2026"
+    },
+    {
+     "body": "Anthropic and OpenAI each released proofs within hours of each other on 23 November.",
+     "headline": "AI Models Claim Proofs of Open Maths Problems",
+     "kicker": "MATH",
+     "source": "kimkj briefing, 28 Nov 2026"
+    },
+    {
+     "body": "The IEA warns of surging power demand from data centres as the AI build-out accelerates.",
+     "headline": "AI Data Centre Emissions Set to Rise 70% by 2030",
+     "kicker": "CLIMATE",
+     "source": "Helsinki Times, 28 Nov 2026"
+    },
+    {
+     "body": "Russia curbs voice calls on the apps, saying the step is needed to fight crime.",
+     "headline": "Moscow Restricts Calls on WhatsApp and Telegram",
+     "kicker": "RUSSIA",
+     "source": "CFR, 28 Nov 2026"
+    },
+    {
+     "body": "Ukraine has little choice but to accept limits that may weaken midrange strikes against Russia.",
+     "headline": "Kyiv Accepts Starlink Speed Limits on Its Drones",
+     "kicker": "UKRAINE",
+     "source": "WSJ, 29 Nov 2026"
+    }
+   ]
+  },
+  {
+   "section": "U.S.",
+   "stories": [
+    {
+     "body": "Heavy rain winds down and power is slowly restored to hundreds of thousands of customers.",
+     "headline": "East Coast Cleans Up After Thanksgiving Storm",
+     "kicker": "STORM",
+     "source": "AP, 29 Nov 2026"
+    },
+    {
+     "body": "The new round targets China and the EU despite warnings higher import costs will fuel inflation.",
+     "headline": "Trump Proposes Tariffs on 14 Trading Partners",
+     "kicker": "TARIFFS",
+     "source": "Helsinki Times, 28 Nov 2026"
+    },
+    {
+     "body": "The president supports the Iraqi leader's push for state control, including halting oil smuggling.",
+     "headline": "Trump Backs Baghdad's Drive Against Militias",
+     "kicker": "IRAQ",
+     "source": "Reuters, 28 Nov 2026"
+    },
+    {
+     "body": "Kyiv's president questions Trump's reference to Putin as a 'friend' as peace talks loom.",
+     "headline": "Zelenskyy Urges U.S. to Pressure Putin",
+     "kicker": "UKRAINE",
+     "source": "AP, 29 Nov 2026"
+    },
+    {
+     "body": "Volker Turk hopes to discuss rights issues with senior officials after Washington spurned a Geneva meeting.",
+     "headline": "UN Rights Chief Seeks Visit to the U.S.",
+     "kicker": "HUMAN RIGHTS",
+     "source": "Reuters, 28 Nov 2026"
+    },
+    {
+     "body": "Shoppers lean on essentials as AI tools and higher costs reshape the biggest retail weekend.",
+     "headline": "Necessities Join Gifts in Black Friday Carts",
+     "kicker": "BLACK FRIDAY",
+     "source": "AP, 28 Nov 2026"
+    }
+   ]
+  }
+ ],
+ "date": "SUNDAY, 29 NOVEMBER 2026",
+ "edition": "WORLD EDITION",
+ "lead": {
+  "body": "Spaniards vote on Sunday in a snap general election called after months of deadlock. Polls put the People's Party ahead of Prime Minister Pedro S\u00e1nchez's Socialists, with Vox third \u2014 but S\u00e1nchez insists he will win a left-wing majority.",
+  "caption": "Voters queue outside a polling station in Madrid on Sunday morning.",
+  "headline": "Spain Votes in Snap Election as S\u00e1nchez Defies the Polls",
+  "kicker": "SPAIN DECIDES",
+  "source": "Reuters; The Guardian, 29 Nov 2026"
+ },
+ "masthead": "THE WORLD TODAY",
+ "medium": [
+  {
+   "body": "Six ships have now been impounded in the Gulf of Oman as Tehran vows to break the blockade; Houthis target Riyadh and a senator urges Congress to end war funding.",
+   "headline": "U.S. Disables Another Ship in Iran Blockade",
+   "kicker": "GULF STANDOFF",
+   "source": "AP; Jamuna TV, 29 Nov 2026"
+  },
+  {
+   "body": "The S&P 500 rose 5.6% and the Nasdaq 6.7% for the week as battered AI stocks rebounded; the Dow closed at 50,775 after a half-day Black Friday session.",
+   "headline": "Wall Street Logs Best Week in Over a Year",
+   "kicker": "MARKETS",
+   "source": "AP; TradingView, 28 Nov 2026"
+  }
+ ],
+ "no": "NO. 333",
+ "ticker": [
+  "F1 Qatar GP race 19:00 at Lusail",
+  "Davis Cup final: Italy v Spain",
+  "Rising Stars final in Doha",
+  "MotoGP finale at Valencia",
+  "NFL: Raiders at Browns tonight",
+  "Man City v Arsenal",
+  "Brentford stun Man Utd 3-0",
+  "OPEC+ meets on output",
+  "COP31 deal rejected",
+  "EU split over \u20ac1.58tn budget",
+  "UN court rules on Rohingya",
+  "USWNT into 2027 World Cup"
+ ],
+ "vol": "VOL. I"
+}
